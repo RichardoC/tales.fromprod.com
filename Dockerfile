@@ -1,4 +1,4 @@
-FROM ruby:4.0.10-alpine3.23@sha256:24be9067c09756e3c5d8315bc1c91d069e89b122b05d0f4f01eb06d7500308ea
+FROM ruby:4.0.10-alpine3.23@sha256:98c61bdf3fb06b4a50271f080052578650ad164b51ca1323aa1dd3ccf5686297
 
 # Based on https://github.com/rockstorm101/jekyll-docker/blob/master/Dockerfile
 
